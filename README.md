@@ -16,7 +16,7 @@ A real-time attack radar on a 3D globe: **real attack data** from a worldwide se
 ![Mapping](https://img.shields.io/badge/mapping-MITRE_ATT%26CK_+_ATLAS-ec835a?style=flat-square&labelColor=1d1e22)
 ![Privacy](https://img.shields.io/badge/IPs-truncated_(GDPR)-8f8d86?style=flat-square&labelColor=1d1e22)
 
-<a href="https://n4wrasp.github.io"><img src="img/screenshot.jpg" alt="Zorya: 3D globe with real attack sources, vulnerabilities of the day and honeypot activity" width="100%"></a>
+<a href="https://n4wrasp.github.io"><img src="img/zorya-demo.gif" alt="Zorya: 3D globe with real attack sources, vulnerabilities of the day and honeypot activity" width="100%"></a>
 
 </div>
 
