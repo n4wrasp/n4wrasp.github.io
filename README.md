@@ -1,5 +1,7 @@
 <div align="center">
 
+**English** · [Español](README.es.md) · [Русский](README.ru.md) · [العربية](README.ar.md) · [中文](README.zh.md)
+
 <img src="img/zorya-logo.svg" alt="Zorya logo" width="110">
 
 # Zorya
@@ -9,14 +11,16 @@
 A real-time attack radar on a 3D globe: **real attack data** from a worldwide sensor network,<br>
 **today's most dangerous vulnerabilities** and **honeypots built to catch AI thieves**.
 
-[![Live demo](https://img.shields.io/badge/▶_Live_demo-n4wrasp.github.io-ffd36b?style=for-the-badge&labelColor=0b0c10)](https://n4wrasp.github.io)
+[![Live demo](https://img.shields.io/badge/▶_Live_demo-n4wrasp.github.io-ffd36b?style=for-the-badge&labelColor=0b0c10)](https://n4wrasp.github.io/?lang=en)
 
 ![Data](https://img.shields.io/badge/data-SANS_ISC_·_CISA_KEV_·_NVD_·_EPSS-3987e5?style=flat-square&labelColor=1d1e22)
 ![Detection](https://img.shields.io/badge/detection-Sigma_rules-199e70?style=flat-square&labelColor=1d1e22)
 ![Mapping](https://img.shields.io/badge/mapping-MITRE_ATT%26CK_+_ATLAS-ec835a?style=flat-square&labelColor=1d1e22)
-![Privacy](https://img.shields.io/badge/IPs-truncated_(GDPR)-8f8d86?style=flat-square&labelColor=1d1e22)
+![Languages](https://img.shields.io/badge/languages-EN_·_ES_·_RU_·_AR_·_ZH-8f8d86?style=flat-square&labelColor=1d1e22)
 
-<a href="https://n4wrasp.github.io"><img src="img/zorya-demo.gif" alt="Zorya: 3D globe with real attack sources, vulnerabilities of the day and honeypot activity" width="100%"></a>
+<a href="https://n4wrasp.github.io/?lang=en"><img src="img/zorya-demo.gif" alt="Zorya: 3D globe with real attack sources, vulnerabilities of the day and honeypot activity" width="100%"></a>
+
+🌐 The site speaks 5 languages: [English](https://n4wrasp.github.io/?lang=en) · [Español](https://n4wrasp.github.io/?lang=es) · [Русский](https://n4wrasp.github.io/?lang=ru) · [العربية](https://n4wrasp.github.io/?lang=ar) · [中文](https://n4wrasp.github.io/?lang=zh)
 
 </div>
 
@@ -31,7 +35,7 @@ A real-time attack radar on a 3D globe: **real attack data** from a worldwide se
 | 🔵 **AI thieves** *(simulation)* | Bots looking for exposed AI servers to steal them (*LLMjacking*) | Zorya's AI honeypot |
 | 🟠 **SSH intruders** *(simulation)* | Bots trying to break into a server, run commands and drop malware | Zorya's SSH honeypot |
 
-The day/night shadow on the globe is calculated from the real position of the sun. Press **"¿Qué estoy viendo?"** on the site for a 7-step guided tour.
+The day/night shadow on the globe is calculated from the real position of the sun. Press **"What am I looking at?"** on the site for a 7-step guided tour.
 
 > **Honest by design:** the gold layer is real data. The blue and orange layers are clearly labelled as a simulation, so the globe stays alive while the honeypots are not exposed to the Internet.
 
@@ -85,7 +89,7 @@ No full IP address is ever published: every IP is truncated to `a.b.x.x` before 
 
 ## 🧰 Tech stack
 
-`Python` · `FastAPI` · `SQLite` · `Docker Compose` · `Cowrie` · `Sigma` · `MITRE ATT&CK / ATLAS` · `globe.gl` · `Three.js` · `GLSL` (custom day/night shader) · `Vanilla JS`
+`Python` · `FastAPI` · `SQLite` · `Docker Compose` · `Cowrie` · `Sigma` · `MITRE ATT&CK / ATLAS` · `globe.gl` · `Three.js` · `GLSL` (custom day/night shader) · `Vanilla JS` · `i18n` (5 languages, right-to-left support)
 
 ## 🙏 Credits
 
